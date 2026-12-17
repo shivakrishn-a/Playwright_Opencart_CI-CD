@@ -1,0 +1,42 @@
+
+#Dependencies
+node_modules/
+/prompts/
+
+#Environments and secrets
+.env
+.evv.local
+.env.*.local
+
+#Playwright test artifacts
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+#Reports
+/reports/
+/allure-results/
+/allure-report/
+/custom-report/
+
+#tool / ide configs 
+.claude/
+.commandcode
+.playwright-cli/
+.playwright-mcp/
+
+#Os files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+#editor swap files
+*.swp
+*.swo
+*~
+
+#logs
+npm-debug.log*
+*.log
